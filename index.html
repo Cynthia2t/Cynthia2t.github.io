@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>I.M.P.A.C.T. U LLC — Business & Investment Advisory</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <style>
+    :root {
+      --red: #d60000;
+      --black: #0d0d0d;
+      --gray: #e5e5e5;
+      --white: #ffffff;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      color: var(--black);
+      background: var(--white);
+      line-height: 1.6;
+    }
+
+    section {
+      padding: 80px 8%;
+      position: relative;
+    }
+
+    h1, h2, h3 {
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    h2 {
+      font-size: 32px;
+      margin-bottom: 40px;
+      position: relative;
+    }
+
+    h2::after {
+      content: "";
+      width: 80px;
+      height: 6px;
+      background: var(--red);
+      display: block;
+      margin-top: 12px;
+    }
+
+    .btn-circle {
+      width: 140px;
+      height: 140px;
+      border-radius: 50%;
+      background: var(--red);
+      color: var(--white);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+      font-weight: bold;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      transition: transform 0.3s ease;
+    }
+
+    .btn-circle:hover {
+      transform: scale(1.05);
+    }
+
+    /* HERO */
+    .hero {
+      background: linear-gradient(135deg, var(--black) 70%, var(--red) 70%);
+      color: var(--white);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 40px;
+    }
+
+    .hero h1 {
+      font-size: 56px;
+      margin-bottom: 24px;
+    }
+
+    .hero p {
+      max-width: 520px;
+      font-size: 18px;
+    }
+
+    /* ABOUT */
+    .about {
+      display: grid;
+      grid-template-columns: 1fr 1.2fr;
+      gap: 60px;
+      align-items: center;
+      background: var(--gray);
+    }
+
+    .about img {
+      width: 100%;
+      height: auto;
+      border-left: 12px solid var(--red);
+    }
+
+    /* SERVICES / ADVANTAGES / PROCESS */
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 40px;
+    }
+
+    .card {
+      padding: 30px;
+      border: 2px solid var(--black);
+      position: relative;
+    }
+
+    .card::before {
+      content: "";
+      width: 24px;
+      height: 24px;
+      background: var(--red);
+      position: absolute;
+      top: -12px;
+      left: -12px;
+    }
+
+    .card h3 {
+      margin-bottom: 16px;
+      font-size: 20px;
+    }
+
+    /* CONTACTS */
+    .contacts {
+      background: var(--black);
+      color: var(--white);
+      min-height: 100vh;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+      align-items: center;
+    }
+
+    .contacts p {
+      max-width: 480px;
+      margin-bottom: 24px;
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    input, textarea {
+      padding: 14px;
+      border: none;
+      font-size: 14px;
+    }
+
+    button {
+      padding: 16px;
+      background: var(--red);
+      color: var(--white);
+      border: none;
+      font-weight: bold;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      cursor: pointer;
+    }
+
+    /* FOOTER */
+    footer {
+      background: var(--black);
+      color: var(--white);
+      text-align: center;
+      padding: 30px 8%;
+      font-size: 14px;
+    }
+
+    @media (max-width: 900px) {
+      .hero, .about, .contacts {
+        grid-template-columns: 1fr;
+      }
+
+      .grid-3 {
+        grid-template-columns: 1fr;
+      }
+
+      .hero {
+        flex-direction: column;
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<!-- 1. HERO -->
+<section class="hero" id="hero">
+  <div>
+    <h1>I.M.P.A.C.T. U LLC</h1>
+    <p>
+      Practical business support and investment advisory focused on measurable outcomes.
+      We help companies structure capital decisions, reduce financial uncertainty,
+      and turn strategy into disciplined execution.
+    </p>
+  </div>
+  <a href="#contacts" class="btn-circle">Contacts</a>
+</section>
+
+<!-- 2. ABOUT -->
+<section class="about">
+  <img src="https://images.unsplash.com/photo-1590650486895-79681b6f26a7?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Nzh8fG9mZmljZSUyMHRlYW18ZW58MHx8MHx8fDA%3D" alt="Office Team">
+  <div>
+    <h2>Who We Are & How We Think</h2>
+    <p>
+      I.M.P.A.C.T. U LLC is a consulting firm built around financial clarity and operational discipline.
+      We work with founders, executives, and investors who need structured advice rather than generic recommendations.
+      Our focus is on real numbers, realistic assumptions, and decision-making frameworks that hold under pressure.
+      We bridge business strategy with finance, ensuring that growth plans are investable and defensible.
+      Every engagement is tailored, data-driven, and aligned with long-term value creation.
+    </p>
+  </div>
+</section>
+
+<!-- 3. SERVICES -->
+<section>
+  <h2>What We Actually Do</h2>
+  <div class="grid-3">
+    <div class="card">
+      <h3>Business Support & Structuring</h3>
+      <p>
+        We help companies design operating models that match their growth ambitions.
+        This includes financial structure, internal controls, and performance metrics.
+        The result is a business that is easier to manage, scale, and finance.
+      </p>
+    </div>
+    <div class="card">
+      <h3>Investment Advisory</h3>
+      <p>
+        We advise on capital allocation, investment readiness, and deal evaluation.
+        Our approach focuses on risk-adjusted returns and realistic exit scenarios.
+        Clients gain a clearer view of where to invest, when to invest, and when not to.
+      </p>
+    </div>
+    <div class="card">
+      <h3>Financial Consulting</h3>
+      <p>
+        From forecasting to cash-flow management, we bring discipline to financial planning.
+        We identify weak points before they become critical issues.
+        This allows leadership to act proactively rather than react defensively.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- 4. ADVANTAGES -->
+<section>
+  <h2>Why Clients Choose Us</h2>
+  <div class="grid-3">
+    <div class="card">
+      <h3>Decision-Focused Advice</h3>
+      <p>
+        We do not produce reports that sit on shelves.
+        Every recommendation is designed to support a specific decision and action.
+      </p>
+    </div>
+    <div class="card">
+      <h3>Independent Perspective</h3>
+      <p>
+        Our advice is not tied to selling products or financial instruments.
+        This ensures objectivity and alignment with client interests.
+      </p>
+    </div>
+    <div class="card">
+      <h3>Execution Mindset</h3>
+      <p>
+        Strategy only matters if it can be executed.
+        We focus on practical implementation and measurable outcomes.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- 5. PROCESS -->
+<section>
+  <h2>Our Working Process</h2>
+  <div class="grid-3">
+    <div class="card">
+      <h3>1. Diagnosis</h3>
+      <p>
+        We analyze financial data, business structure, and strategic objectives
+        to identify constraints, risks, and opportunities.
+      </p>
+    </div>
+    <div class="card">
+      <h3>2. Structuring</h3>
+      <p>
+        We develop clear scenarios, financial models, and strategic options
+        that support informed decision-making.
+      </p>
+    </div>
+    <div class="card">
+      <h3>3. Guidance & Control</h3>
+      <p>
+        We support implementation and monitor key indicators,
+        ensuring decisions translate into real results.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- 6. CONTACTS -->
+<section class="contacts" id="contacts">
+  <div>
+    <h2>Start the Conversation</h2>
+    <p>
+      If you are facing strategic, financial, or investment decisions,
+      we are ready to provide structured and independent advice.
+      Reach out to discuss your situation and next steps.
+    </p>
+    <p>
+      Email: <strong>team@impactu.services</strong><br>
+      Address: 9380 Sherman Rd, Chesterland, OH 44026, USA
+    </p>
+  </div>
+  <form>
+    <input type="text" placeholder="Your Name">
+    <input type="email" placeholder="Your Email">
+    <textarea rows="5" placeholder="Briefly describe your request"></textarea>
+    <button type="submit">Send Message</button>
+  </form>
+</section>
+
+<!-- 8. FOOTER -->
+<footer>
+  © 2026 I.M.P.A.C.T. U LLC. Business Support, Investment Advice & Financial Consulting.
+</footer>
+
+</body>
+</html>
